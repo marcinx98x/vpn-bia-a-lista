@@ -182,8 +182,7 @@ vs2133.vcdn.biz
 vs2142.vcdn.biz
 
 #IPTV List Domain
-yht.rkt2022.xyz:8080
-garaveli.123tv.to:8080
+
 
 #Torrents Sites
 feniks-site24.pl
