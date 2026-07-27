@@ -115,25 +115,6 @@ media.fly.cdn.hbomax.com
 *.lumen.com
 
 #Prime Video
-absudwlaeaqeaaaydanqmguttx4tb.ta.vod-dash.main.amazon.pv-cdn.net
-absudwlaeaqeaaayhwlyihf45oc4m.ta.vod-dash.main.amazon.pv-cdn.net
-absudwlaeaqeaaaygo5gc656k7ylm.ta.vod-dash.main.amazon.pv-cdn.net
-absudwlaeaqeaaayekgvxghmuvjfn.vod-dash.main.amazon.pv-cdn.net
-absudwlaeaqeaaaykqzmq7hts5mke.ta.vod-dash.main.amazon.pv-cdn.net
-cloudfront.xp-assets.aiv-cdn.net
-6e5351d7ad9e61e3eb9b7bb3b36ab3a0a41f44960fd9fe3157824a833d65bf7.us-east-1.prod.service.minerva.devices.a2z.com
-fb788ee3e13c37e386c4fc5c50068dbd4f2d37ac192335d0d1dfd07cb52635b.us-east-1.prod.service.minerva.devices.a2z.com
-images-eu.ssl-images-amazon.com
-m.media-amazon.com
-fls-na.amazon.com
-cf-trickplay.aux.pv-cdn.net
-atv-ps-eu.primevideo.com
-www.primevideo.com
-a189vod-dash-pv-ta-amazon.akamaized.net
-unagi-eu.amazon.com
-global.telemetry.insights.video.a2z.com
-prod.us-east-1.sonar.prime-video.amazon.dev
-ipv6.unagi-na.amazon.com
 
 
 #PL Sites
