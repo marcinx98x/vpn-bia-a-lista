@@ -115,7 +115,59 @@ media.fly.cdn.hbomax.com
 *.lumen.com
 
 #Prime Video
+full:d1v5ir2lpwr8os.cloudfront.net
+full:d22qjgkvxw22r6.cloudfront.net
+full:d25xi40x97liuc.cloudfront.net
+full:d27xxe7juh1us6.cloudfront.net
+full:dmqdd6hw24ucf.cloudfront.net
+full:images-eu.ssl-images-amazon.com
+full:images-na.ssl-images-amazon.com
+full:images-fe.ssl-images-amazon.com
+full:msh.amazon.co.uk
+full:static.siege-amazon.com
+aiv-cdn.net
+amazonprimevideo.cn @cn
+amazonprimevideo.com.cn @cn
+amazonprimevideos.com
+amazonvideo.cc
+amazonvideo.com
+prime-video.com
+primevideo.cc
+primevideo.com
+primevideo.info
+primevideo.org
+primevideo.tv
+prod.service.minerva.devices.a2z.com
 
+#Netflix
+fast.com
+netflix.ca
+netflix.com
+netflix.net
+netflixinvestor.com
+netflixtechblog.com
+nflxext.com
+nflximg.com
+nflximg.net
+nflxsearch.net
+nflxso.net
+nflxvideo.net
+netflixdnstest0.com
+netflixdnstest1.com
+netflixdnstest2.com
+netflixdnstest3.com
+netflixdnstest4.com
+netflixdnstest5.com
+netflixdnstest6.com
+netflixdnstest7.com
+netflixdnstest8.com
+netflixdnstest9.com
+netflixdnstest10.com
+regexp:(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com$
+regexp:(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com$
+regexp:(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com$
+regexp:(^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com$
+full:netflix.com.edgesuite.net
 
 #PL Sites
 gov.pl
