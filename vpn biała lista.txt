@@ -58,15 +58,6 @@ nflxext.com
 nflxsearch.net
 
 # ==========================================
-# AMAZON PRIME VIDEO
-# ==========================================
-primevideo.com
-amazonvideo.com
-aiv-cdn.net
-atv-ps.amazon.com
-media-amazon.com
-
-# ==========================================
 # DISNEY+
 # ==========================================
 disneyplus.com
