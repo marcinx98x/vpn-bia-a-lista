@@ -1,198 +1,141 @@
-#Prime Video
-primevideo.com
-*.primevideo.com
-amazonvideo.com
-*.amazonvideo.com
-aiv-cdn.net
-*.aiv-cdn.net
-atv-ps.amazon.com
-*.atv-ps.amazon.com
-media-amazon.com
-*.media-amazon.com
-amazon.co.uk
-*.amazon.co.uk
-amazon.com
-*.amazon.com
-
-#Netflix
-netflix.com
-*.netflix.com
-netflix.net
-*.netflix.net
-nflxvideo.net
-*.nflxvideo.net
-nflximg.net
-*.nflximg.net
-nflxso.net
-*.nflxso.net
-nflxext.com
-*.nflxext.com
-nflxsearch.net
-*.nflxsearch.net
-
-#CANAL+ ONLINE
-canalplus.com
-*.canalplus.com
-canalplus.pl
-*.canalplus.pl
-
-#CDA PREMIUM
-cda.pl
-*.cda.pl
-
-#MEGOGO
-megogo.net
-*.megogo.net
-megogo.pl
-*.megogo.pl
-
-#WP PILOT
-pilot.wp.pl
-*.pilot.wp.pl
-wp.pl
-*.wp.pl
-
-#SWEET.TV
-sweet.tv
-*.sweet.tv
-
-#TVN24 GO
-tvn24go.pl
-*.tvn24go.pl
-
-#Player.pl
+# ==========================================
+# PLAYER.PL / TVN
+# ==========================================
 player.pl
-*.player.pl
 tvn.pl
-*.tvn.pl
 tvnplayer.pl
-*.tvnplayer.pl
-redcdn.pl
-*.redcdn.pl
-*.dcs.redcdn.pl
-n-*.dcs.redcdn.pl
 tvn24.pl
-*.tvn24.pl
-*.o2.pl
-ssl.p.jwpcdn.com
-*.jwpcdn.com
-*.jwplatform.com
+tvn24go.pl
+redcdn.pl
+jwpcdn.com
+jwplatform.com
 
-#Polsat Box Go
+# ==========================================
+# POLSAT BOX GO
+# ==========================================
 polsatboxgo.pl
-*.polsatboxgo.pl
 cyfrowypolsat.pl
-*.cyfrowypolsat.pl
 ipla.tv
-*.ipla.tv
 polsat.pl
-*.polsat.pl
 polsatsport.pl
-*.polsatsport.pl
 redefine.pl
-*.redefine.pl
-b2c.redefine.pl
-b2c-www.redefine.pl
-getmedia.redefine.pl
-media.redefine.pl
-redirector.redefine.pl
-s.redefine.pl
 pluscdn.pl
-*.pluscdn.pl
-redcdn.pl
-*.redcdn.pl
-*.dcs.redcdn.pl
-*.akamaihd.net
-*.akamaized.net
-*.edgekey.net
 
-#TVP VOD
+# ==========================================
+# TVP VOD
+# ==========================================
 tvp.pl
-*.tvp.pl
-vod.tvp.pl
-stream.tvp.pl
-sport.tvp.pl
-info.tvp.pl
-polonia.tvp.pl
-*.rsdt-waw*.tvp.pl
-redge.media
-*.redge.media
-redefine.pl
-*.redefine.pl
-redcdn.pl
-*.redcdn.pl
-*.dcs.redcdn.pl
 tvp.info
-*.tvp.info
+redge.media
 
-#SkyShowtime
+# ==========================================
+# SKYSHOWTIME
+# ==========================================
 skyshowtime.com
-*.skyshowtime.com
-corporate.skyshowtime.com
 nbcuott.com
-*.nbcuott.com
-*.spc.prod.nbcuott.com
 nbcuni.com
-*.nbcuni.com
-*.ocellus.nbcuni.com
 peacocktv.com
-*.peacocktv.com
-*.cdn.peacocktv.com
-*.disco.peacocktv.com
-*.ovp.peacocktv.com
 sky.com
-*.sky.com
-cdn.sky.com
-linear.sky.com
 demdex.net
-*.demdex.net
-skyshowtimeuk.demdex.net
-mediatailor.eu-west-1.amazonaws.com
-*.mediatailor.eu-west-1.amazonaws.com
-*.amazonaws.com
-*.akamaihd.net
-*.akamaized.net
-*.edgekey.net
 
-#HBO MAX
+# ==========================================
+# HBO MAX
+# ==========================================
 max.com
-*.max.com
-play.max.com
 hbomax.com
-*.hbomax.com
 hbo.com
-*.hbo.com
-comet.api.hbo.com
-markers.api.hbo.com
-telegraph.api.hbo.com
-*.api.hbo.com
-cdn.hbomax.com
-*.cdn.hbomax.com
-media.fly.cdn.hbomax.com
-*.lv3.cdn.hbomax.com
-*.fly.cdn.hbomax.com
-*.akamaihd.net
-*.akamaized.net
-*.edgekey.net
-*.lumen.com
+lumen.com
 
-#PL Sites
+# ==========================================
+# NETFLIX
+# ==========================================
+netflix.com
+netflix.net
+nflxvideo.net
+nflximg.net
+nflxso.net
+nflxext.com
+nflxsearch.net
+
+# ==========================================
+# AMAZON PRIME VIDEO
+# ==========================================
+primevideo.com
+amazonvideo.com
+aiv-cdn.net
+atv-ps.amazon.com
+media-amazon.com
+
+# ==========================================
+# DISNEY+
+# ==========================================
+disneyplus.com
+disney-plus.net
+bamgrid.com
+dssott.com
+
+# ==========================================
+# APPLE TV+
+# ==========================================
+tv.apple.com
+apple.com
+
+# ==========================================
+# PARAMOUNT+
+# ==========================================
+paramountplus.com
+pplusstatic.com
+
+
+# ==========================================
+# CANAL+ ONLINE
+# ==========================================
+canalplus.pl
+canalplus.com
+
+# ==========================================
+# CDA PREMIUM
+# ==========================================
+cda.pl
+
+# ==========================================
+# MEGOGO
+# ==========================================
+megogo.pl
+megogo.net
+
+# ==========================================
+# WP PILOT
+# ==========================================
+pilot.wp.pl
+wp.pl
+
+# ==========================================
+# SWEET.TV
+# ==========================================
+sweet.tv
+
+# ==========================================
+# GOV.PL
+# ==========================================
 gov.pl
 
-
-#IPTV
-
-
-#IPTV List Domain
-
-#www vpn
-xpenology.com
-
-
-#Torrents Sites
+# ==========================================
+# TORRENTS
+# ==========================================
 feniks-site24.pl
 thepiratebaye.org
 
-#Adult Sites
+# ==========================================
+# ADULT SITES
+# ==========================================
 xhaccess.com
 xes.pl
+
+# ==========================================
+# CDN - OPCJONALNE
+# UWAGA: DOMENY WSPÓŁDZIELONE
+# ==========================================
+akamaihd.net
+akamaized.net
+edgekey.net
