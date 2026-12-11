@@ -1,3 +1,65 @@
+#Prime Video
+primevideo.com
+*.primevideo.com
+amazonvideo.com
+*.amazonvideo.com
+aiv-cdn.net
+*.aiv-cdn.net
+atv-ps.amazon.com
+*.atv-ps.amazon.com
+media-amazon.com
+*.media-amazon.com
+amazon.co.uk
+*.amazon.co.uk
+amazon.com
+*.amazon.com
+
+#Netflix
+netflix.com
+*.netflix.com
+netflix.net
+*.netflix.net
+nflxvideo.net
+*.nflxvideo.net
+nflximg.net
+*.nflximg.net
+nflxso.net
+*.nflxso.net
+nflxext.com
+*.nflxext.com
+nflxsearch.net
+*.nflxsearch.net
+
+#CANAL+ ONLINE
+canalplus.com
+*.canalplus.com
+canalplus.pl
+*.canalplus.pl
+
+#CDA PREMIUM
+cda.pl
+*.cda.pl
+
+#MEGOGO
+megogo.net
+*.megogo.net
+megogo.pl
+*.megogo.pl
+
+#WP PILOT
+pilot.wp.pl
+*.pilot.wp.pl
+wp.pl
+*.wp.pl
+
+#SWEET.TV
+sweet.tv
+*.sweet.tv
+
+#TVN24 GO
+tvn24go.pl
+*.tvn24go.pl
+
 #Player.pl
 player.pl
 *.player.pl
@@ -113,12 +175,6 @@ media.fly.cdn.hbomax.com
 *.akamaized.net
 *.edgekey.net
 *.lumen.com
-
-#Prime Video
-
-
-#Netflix
-
 
 #PL Sites
 gov.pl
